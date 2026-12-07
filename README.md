@@ -11,32 +11,29 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. First, draw the horizontal reference line and mark the centre point to start the isometric drawing.
+ <img width="480" height="831" alt="Screenshot 2026-12-05 180344" src="https://github.com/user-attachments/assets/0216e843-a752-4d2a-973d-2bc5872bd8b6" />
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+2. Using the isometric axes, draw the top surface of the table as a square of 30 x 30 mm.
+3. Complete the parallelogram by connecting the corresponding endpoints to form the tabletop.
+4. From the four edges of the tabletop, draw vertical lines downward to represent the thickness of the
+tabletop.
+5. Maintain a thickness of 4 mm and connect the bottom edges to complete the tabletop.
+6. At the four corners of the tabletop, draw the four supporting legs. Each leg should have a cross sectional
+dimension of 2 x 2 mm.
+<img width="490" height="823" alt="Screenshot 2026-12-05 180756" src="https://github.com/user-attachments/assets/400287eb-8d63-49f4-b6ce-0058376c6885" />
 
-### STEP-2:
-Select sketch option and choose create sketch
-
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
-
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+7. Extrude all four legs vertically downward to a height of 30 mm from the bottom surface of the tabletop.
+8. Connect the vertical edges of each leg to form rectangular supporting structures.
+9. Finally, darken the visible outlines, erase the unwanted construction lines and mark all the required
+dimensions
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+<img width="1152" height="751" alt="Screenshot 2026-11-30 154206" src="https://github.com/user-attachments/assets/8a5bf2a0-671d-4728-8c51-0307285ffbda" />
 
 ## OUTPUT
 
+<img width="1067" height="762" alt="Screenshot 2026-11-30 154556" src="https://github.com/user-attachments/assets/f4a8db09-31bc-43b4-b839-d7a5abdfb2c5" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
